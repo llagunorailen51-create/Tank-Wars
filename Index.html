@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tank Battle Game</title>
+  <style>
+    body {
+      text-align: center;
+      background: #333;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      margin-top: 20px;
+    }
+    canvas {
+      background: lightblue;
+      display: block;
+      margin: 20px auto;
+    }
+    .controls {
+      margin-top: 20px;
+    }
+    input[type="range"] {
+      width: 200px;
+      margin: 0 10px;
+    }
+    .button-container {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tank Battle</h1>
+  <canvas id="gameCanvas" width="800" height="450"></canvas>
+  
+  <div class="controls">
+    <p>Angle: <input type="range" id="angle" min="0" max="90" value="45"></p>
+    <p>Power: <input type="range" id="power" min="10" max="100" value="50"></p>
+  </div>
+  
+  <div class="button-container">
+    <button onclick="alert('This is a placeholder for the shooting functionality.')">Shoot</button>
+  </div>
+
+  <script>
+    // JavaScript logic for interactivity will be omitted as requested.
+  </script>
+</body>
+</html>
